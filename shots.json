@@ -1,0 +1,5 @@
+[
+  { "name": "1-title.png", "query": "?shot=title&seed=2718&stage=1" },
+  { "name": "2-chase.png", "query": "?shot=play&seed=2718&stage=2" },
+  { "name": "3-escaped.png", "query": "?shot=escaped&seed=2718&stage=3" }
+]
